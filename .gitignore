@@ -25,6 +25,7 @@ replay_pid*
 
 # Advent of Code puzzle inputs (must not be shared)
 input.txt
+example.txt
 
 # macOS
 .DS_Store
